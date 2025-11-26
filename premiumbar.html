@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: rgba(255, 255, 255, 0.65);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 -4px 25px rgba(0,0,0,0.25);
+    display: flex;
+    justify-content: space-around;
+    padding: 10px 0;
+    z-index: 999999;
+    border-top: 2px solid rgba(255,215,0,0.4);
+    font-family: 'Arial', sans-serif;
+}
+
+.bottom-item {
+    text-align: center;
+    font-size: 12px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #333;
+}
+
+.bottom-item img {
+    width: 28px;
+    height: 28px;
+    margin-bottom: 4px;
+    filter: drop-shadow(0px 2px 3px rgba(0,0,0,0.25));
+}
+
+.label {
+    background: linear-gradient(45deg, #D4AF37, #FFDF00);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+</style>
+</head>
+<body>
+
+<div class="bottom-nav">
+
+    <a href="https://wa.me/918439616120" class="bottom-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/124/124034.png">
+        <div class="label">WhatsApp</div>
+    </a>
+
+    <a href="tel:918439616120" class="bottom-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png">
+        <div class="label">Call</div>
+    </a>
+
+    <a href="https://www.vrindavantourandtravels.in" class="bottom-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png">
+        <div class="label">Home</div>
+    </a>
+
+    <a href="#booking" class="bottom-item">
+        <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png">
+        <div class="label">Booking</div>
+    </a>
+
+</div>
+
+</body>
+</html>
